@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Remodelaciones Arechiga</title>
+
+<style>
+:root{
+    --primario:#2f4f4f;
+    --secundario:#f6a623;
+    --texto:#333333;
+    --bordes:rgba(47,79,79,.15);
+    --sombra:0 20px 45px rgba(0,0,0,.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    background:linear-gradient(135deg,#f3f2ef 0%,#ffffff 100%);
+    color:var(--texto);
+    line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+    background:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80') center center/cover no-repeat;
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:2rem;
+    position:relative;
+    color:white;
+}
+
+header::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:900px;
+}
+
+.hero-content h1{
+    font-size:clamp(2.5rem,5vw,4.8rem);
+    line-height:1.1;
+    margin-bottom:1rem;
+}
+
+.hero-content p{
+    font-size:1.15rem;
+    margin-bottom:1.5rem;
+}
+
+/* BOTONES */
+
+.hero-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    justify-content:center;
+}
+
+.hero-buttons a{
+    text-decoration:none;
+    padding:1rem 2rem;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero-buttons a:hover{
+    transform:translateY(-3px);
+}
+
+.btn-primary{
+    background:var(--secundario);
+    color:white;
+}
+
+.btn-secondary{
+    background:white;
+    color:var(--primario);
+}
+
+/* CONTENIDO */
+
+main{
+    max-width:1180px;
+    margin:2rem auto;
+    padding:0 1.5rem;
+}
+
+.card{
+    background:white;
+    border-radius:24px;
+    padding:2rem;
+    margin-bottom:2rem;
+    box-shadow:var(--sombra);
+    border:1px solid var(--bordes);
+}
+
+.section-title{
+    color:var(--primario);
+    margin-bottom:1.5rem;
+    font-size:1.9rem;
+}
+
+.grid{
+    display:grid;
+    gap:1.5rem;
+}
+
+.grid-3{
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+.service{
+    background:#fdf7ef;
+    border:1px solid rgba(246,166,35,.15);
+    border-radius:20px;
+    padding:1.7rem;
+}
+
+.service h3{
+    margin-bottom:.8rem;
+}
+
+.service p{
+    color:#5f5f5f;
+}
+
+/* SOBRE NOSOTROS */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:2rem;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    height:100%;
+    border-radius:24px;
+    object-fit:cover;
+}
+
+/* CONTACTO */
+
+.contact-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    margin-top:1rem;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:2rem;
+    color:#666;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    header{
+        min-height:80vh;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .hero-content h1{
+        font-size:2.6rem;
+    }
+
+    .contact-buttons{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero-content">
+
+        <p>Expertos en remodelaciones residenciales y comerciales</p>
+
+        <h1>Transformamos espacios con estilo, calidad y confianza</h1>
+
+        <p>
+            Diseños personalizados, materiales de primera y atención completa
+            desde la primera consulta hasta la entrega final.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#servicios" class="btn-primary">Ver servicios</a>
+            <a href="#contacto" class="btn-secondary">Solicitar cotización</a>
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- SERVICIOS -->
+
+    <section class="card" id="servicios">
+
+        <h2 class="section-title">Nuestros servicios</h2>
+
+        <div class="grid grid-3">
+
+            <article class="service">
+                <h3>Remodelación de cocinas</h3>
+                <p>
+                    Renovamos cocinas modernas y funcionales con mobiliario a medida,
+                    iluminación inteligente y acabados resistentes.
+                </p>
+            </article>
+
+            <article class="service">
+                <h3>Baños y vestidores</h3>
+                <p>
+                    Espacios elegantes y prácticos con asesoría en diseño,
+                    instalación de sanitarios y detalles de lujo.
+                </p>
+            </article>
+
+            <article class="service">
+                <h3>Interiorismo integral</h3>
+                <p>
+                    Diseño completo de salas, oficinas y locales comerciales
+                    que reflejan tu identidad y maximizan el confort.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- NOSOTROS -->
+
+    <section class="card about">
+
+        <div>
+
+            <h2 class="section-title">¿Por qué elegirnos?</h2>
+
+            <p>
+                Somos un equipo comprometido con la calidad, la puntualidad
+                y la satisfacción total del cliente. Cada proyecto recibe
+                atención personalizada y supervisión profesional.
+            </p>
+
+            <ul style="margin-top:1rem; list-style:none;">
+                <li>✔ Evaluación gratuita</li>
+                <li>✔ Presupuesto transparente</li>
+                <li>✔ Materiales de calidad</li>
+                <li>✔ Garantía en mano de obra</li>
+                <li>✔ Atención personalizada</li>
+            </ul>
+
+        </div>
+
+        <div>
+            <img
+            src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80"
+            alt="Remodelación moderna">
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section class="card" id="contacto">
+
+        <h2 class="section-title">Contáctanos</h2>
+
+        <p>
+            Solicita una cotización sin compromiso y comienza a transformar
+            tu hogar o negocio.
+        </p>
+
+        <div class="contact-buttons">
+
+            <a href="tel:+523121999936" class="btn-secondary">
+                📞 Llamar ahora
+            </a>
+
+            <a href="https://wa.me/523121999936" target="_blank" class="btn-primary">
+                WhatsApp
+            </a>
+
+        </div>
+
+        <p style="margin-top:1rem;font-weight:bold;">
+            Teléfono: 312 199 9936
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    Remodelaciones Arechiga © 2026 | Diseño y remodelación de espacios
+</footer>
+
+</body>
+</html>
